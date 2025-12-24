@@ -1,0 +1,69 @@
+#parent{
+    position: absolute;
+    background: url(image/bg.jpg);
+    background-size: cover;
+    height: 100%;
+    width: 100%;
+    top: 0;
+    left: 0;
+}
+body{
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+#child{
+    position: absolute;
+    background-color: orange;
+    height: 85%;
+    width: 32%;
+    left: 7%;
+    bottom: 0;
+    border-radius: 15px 15px 0px 0px;
+}
+#logo{
+    position: absolute;
+    height: 7.5%;
+    left: 71%;
+    top: 10%;
+}
+#par{
+    position: absolute;
+    left: 10%;
+    top: 25%;
+    color: rgb(58, 51, 51);
+}
+#wel{
+    font-size: 37px;
+}
+#prov{
+    font-size: 37px;
+    font-weight: bolder;
+}
+#form{
+    position: absolute;
+    top: 60%;
+    left: 10%;
+}
+#user{
+    padding: 12px;
+    border-radius: 20px;
+    width: 250px;
+    border: 0;
+    outline: 0;
+}
+#pass{
+    padding: 12px;
+    border-radius: 20px;
+    width: 250px;
+    border: 0;
+    outline: 0;
+}
+#sub{
+    padding: 15px;
+    border-radius: 5px;
+    width: 360px;
+    border: 0;
+    outline: 0;
+    font-weight: bold;
+    color: white;
+    background-color: rgb(58, 51, 51);
+}
